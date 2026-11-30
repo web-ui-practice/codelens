@@ -72,3 +72,136 @@
   font-size: 13px;
   color: var(--color-text-muted);
 }
+
+.scanCard {
+  margin-top: 24px;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.scanForm {
+  margin-top: 12px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.scanRow {
+  display: flex;
+  gap: 12px;
+}
+
+.input {
+  flex: 1;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-input);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 14px;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.previewCard {
+  margin-top: 24px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.codeBlock {
+  margin: 0;
+  padding: 12px 0;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-input);
+  font-family: var(--font-code);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.line {
+  display: flex;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.lineNumber {
+  width: 24px;
+  text-align: right;
+  color: var(--color-text-muted);
+}
+
+.highlighted {
+  background-color: rgba(255, 177, 120, 0.12);
+}
+
+.meta {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.severity {
+  font-weight: 500;
+  color: var(--color-severity-high);
+}
+
+.severity::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background-color: var(--color-severity-high);
+}
+
+.findingTitle {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.findingText {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
