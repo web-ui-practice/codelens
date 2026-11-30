@@ -59,31 +59,32 @@ function MainPage() {
         </Card>
       </div>
 
-      <Card>
-        <p className={styles.eyebrow}>From blind spot to next step</p>
-
-        <div className={styles.previewGrid}>
-          <pre className={styles.codeBlock}>
-            {codeLines.map((line) => (
-              <div key={line.number} 
-              className={`${styles.line} ${line.highlighted ? styles.highlighted : ''}`}>
-                <span className={styles.lineNumber}>{line.number}</span>
-                <span>{line.code}</span>
-              </div>
-            ))}
-          </pre>
-          <div className={styles.finding}>
-            <p className={styles.meta}> 
-             <span className={styles.severity}>High</span>
-             · Accessibility · High confidence
-            </p>
-            <h3 className={styles.findingTitle}>An image deserves a description.</h3>
-            <p className={styles.findingText}>
-              Add descriptive alternative text so screen readers can tell the whole story.
-            </p>
-          </div>
-        </div>
-      </Card>
+      <div className={styles.previewCard}>
+       <Card>
+         <p className={styles.eyebrow}>From blind spot to next step</p>
+         <div className={styles.previewGrid}>
+           <pre className={styles.codeBlock}>
+             {codeLines.map((line) => (
+               <div key={line.number} 
+               className={`${styles.line} ${line.highlighted ? styles.highlighted : ''}`}>
+                 <span className={styles.lineNumber}>{line.number}</span>
+                 <span>{line.code}</span>
+               </div>
+             ))}
+           </pre>
+           <div className={styles.finding}>
+             <p className={styles.meta}> 
+              <span className={styles.severity}>High</span>
+              · Accessibility · High confidence
+             </p>
+             <h3 className={styles.findingTitle}>An image deserves a description.</h3>
+             <p className={styles.findingText}>
+               Add descriptive alternative text so screen readers can tell the whole story.
+             </p>
+           </div>
+         </div>
+       </Card>
+      </div>
     </main>
   );
 }
