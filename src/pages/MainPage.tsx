@@ -2,6 +2,7 @@ import styles from './MainPage.module.css';
 import Button from '../components/Button/Button';
 import { useNavigate } from 'react-router';
 import Card from '../components/Card/Card';
+import Input from '../components/Input/Input';
 
 const codeLines = [
   { number: 40, code: '<article className="product">' },
@@ -44,9 +45,9 @@ function MainPage() {
               GitHub repository URL
             </label>
             <div className={styles.scanRow}>
-              <input
+              <Input
+                label="GitHub repository URL"
                 id="repo-url"
-                className={styles.input}
                 placeholder="https://github.com/acme/web-platform"
               />
               <Button variant="secondary">Scan repository →</Button>
