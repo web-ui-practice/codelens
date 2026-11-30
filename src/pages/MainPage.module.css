@@ -77,31 +77,6 @@
   margin-top: 24px;
 }
 
-.cardTitle {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.45;
-  color: var(--color-text);
-}
-
-.scanForm {
-  margin-top: 12px;
-}
-
-.scanRow {
-  display: flex;
-  gap: 12px;
-  align-items: flex-end;
-}
-
-.hint {
-  margin: 12px 0 0;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--color-text-muted);
-}
-
 .previewCard {
   margin-top: 24px;
 }

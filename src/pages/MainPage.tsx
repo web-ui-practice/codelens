@@ -3,6 +3,7 @@ import Button from '../components/Button/Button';
 import { useNavigate } from 'react-router';
 import Card from '../components/Card/Card';
 import Input from '../components/Input/Input';
+import ScanForm from '../components/ScanForm/ScanForm';
 
 const codeLines = [
   { number: 40, code: '<article className="product">' },
@@ -37,54 +38,39 @@ function MainPage() {
       </section>
 
       <div className={styles.scanCard}>
-        <Card>
-          <h2 className={styles.cardTitle}>Just looking? Scan a public repo.</h2>
-
-          <form className={styles.scanForm}>
-            <label htmlFor="repo-url" className={styles.label}>
-              GitHub repository URL
-            </label>
-            <div className={styles.scanRow}>
-              <Input
-                label="GitHub repository URL"
-                id="repo-url"
-                placeholder="https://github.com/acme/web-platform"
-              />
-              <Button variant="secondary">Scan repository →</Button>
-            </div>
-          </form>
-
-          <p className={styles.hint}>
-            Connect your AI provider before your first scan. No code is stored after analysis.
-          </p>
-        </Card>
+        <ScanForm
+          title="Just looking? Scan a public repo."
+          placeholder="https://github.com/acme/web-platform"
+          hint="Connect your AI provider before your first scan. No code is stored after analysis."
+        />
       </div>
 
       <div className={styles.previewCard}>
-       <Card>
-         <p className={styles.eyebrow}>From blind spot to next step</p>
-         <div className={styles.previewGrid}>
-           <pre className={styles.codeBlock}>
-             {codeLines.map((line) => (
-               <div key={line.number} 
-               className={`${styles.line} ${line.highlighted ? styles.highlighted : ''}`}>
-                 <span className={styles.lineNumber}>{line.number}</span>
-                 <span>{line.code}</span>
-               </div>
-             ))}
-           </pre>
-           <div className={styles.finding}>
-             <p className={styles.meta}> 
-              <span className={styles.severity}>High</span>
-              · Accessibility · High confidence
-             </p>
-             <h3 className={styles.findingTitle}>An image deserves a description.</h3>
-             <p className={styles.findingText}>
-               Add descriptive alternative text so screen readers can tell the whole story.
-             </p>
-           </div>
-         </div>
-       </Card>
+        <Card>
+          <p className={styles.eyebrow}>From blind spot to next step</p>
+          <div className={styles.previewGrid}>
+            <pre className={styles.codeBlock}>
+              {codeLines.map((line) => (
+                <div
+                  key={line.number}
+                  className={`${styles.line} ${line.highlighted ? styles.highlighted : ''}`}
+                >
+                  <span className={styles.lineNumber}>{line.number}</span>
+                  <span>{line.code}</span>
+                </div>
+              ))}
+            </pre>
+            <div className={styles.finding}>
+              <p className={styles.meta}>
+                <span className={styles.severity}>High</span>· Accessibility · High confidence
+              </p>
+              <h3 className={styles.findingTitle}>An image deserves a description.</h3>
+              <p className={styles.findingText}>
+                Add descriptive alternative text so screen readers can tell the whole story.
+              </p>
+            </div>
+          </div>
+        </Card>
       </div>
     </main>
   );
