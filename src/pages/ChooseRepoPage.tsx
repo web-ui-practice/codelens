@@ -34,7 +34,7 @@ function ChooseRepoPage () {
 
                  <div className={styles.repoActions}>
                   <span className={styles.score}>{repo.score}</span>
-                  <Button variant={isSelected ? 'primary' : 'secondary'}>Select repository</Button>
+                  <Button onClick={() => setSelectedRepoId(repo.id)} variant={isSelected ? 'primary' : 'secondary'}>Select repository</Button>
                  </div>
                 </li>            
             )
