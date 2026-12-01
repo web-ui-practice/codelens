@@ -2,7 +2,6 @@ import styles from './MainPage.module.css';
 import Button from '../components/Button/Button';
 import { useNavigate } from 'react-router';
 import Card from '../components/Card/Card';
-import Input from '../components/Input/Input';
 import ScanForm from '../components/ScanForm/ScanForm';
 
 const codeLines = [

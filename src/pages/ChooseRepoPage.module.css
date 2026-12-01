@@ -1,0 +1,86 @@
+.container {
+  max-width: 848px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 24px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.search {
+  margin-top: 24px;
+}
+
+.repoList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repoCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background-color: var(--color-surface);
+}
+
+.selected {
+  border-color: var(--color-accent);
+}
+
+.repoName {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.repoMeta {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.repoActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.score {
+  font-size: 20px;
+  font-weight: 600;
+  color: #A59AFF;
+}
+
+.scan {
+  margin-top: 24px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
