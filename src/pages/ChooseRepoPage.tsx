@@ -12,19 +12,21 @@ const repos = [
 
 function ChooseRepoPage () {
     const [selectedRepoId, setSelectedRepoId] = useState('web-platform');
+    const [search, setSearch] = useState('');
+    const filteredRepos = repos.filter((repo) => repo.name.toLowerCase().includes(search.toLowerCase()));
+
 
     return(
         <main className={styles.container}>
          <h1 className={styles.title}>Start with a repository.</h1>
          <p className={styles.subtitle}>Connected as your GitHub account. Read-only access to selected repositories.</p>
          <div className={styles.search}>
-            <Input label='Search repositories' placeholder='Search your repositories' id="repo-search" />
+            <Input label='Search repositories' placeholder='Search your repositories' id="repo-search" value={search} onChange={(event) => setSearch(event.target.value)} />
          </div>
 
          <ul className={styles.repoList}>
-          {repos.map((repo) => {
-            const isSelected = repo.id === selectedRepoId;
-            
+          {filteredRepos.map((repo) => {
+            const isSelected = repo.id === selectedRepoId;            
             return (
                 <li key={repo.id} className={`${styles.repoCard} ${isSelected ? styles.selected : ''}`}>
                  <div>
