@@ -84,3 +84,28 @@
   font-size: 13px;
   color: var(--color-text-muted);
 }
+
+.empty {
+  margin-top: 24px;
+}
+
+.emptyInner {
+  padding: 24px 0;
+  text-align: center;
+}
+
+.emptyTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.emptyText {
+  max-width: 400px;
+  margin: 12px auto;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
