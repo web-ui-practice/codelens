@@ -1,13 +1,47 @@
+* {
+  box-sizing: border-box;
+}
 :root {
   --color-accent: #7760E8;
   --color-surface: #121419;
   --color-bg: #0B0C10;
   --font-main: "Inter", sans-serif;
   --font-code: "JetBrains Mono", monospace;
+  --color-text: #F3F4F7;
+  --color-text-muted: #B4BAC8;
+  --color-border: #2B2E38;
+  --color-severity-high: #FFB178;
+  --color-surface-raised: #1B1E25;
+  --transition: 150ms ease;
 }
 
 body {
   background-color: var(--color-bg);
   color: #fff;
   font-family: var(--font-main);
+  margin: 0;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main {
+  animation: fade-in 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

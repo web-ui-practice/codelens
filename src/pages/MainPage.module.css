@@ -1,0 +1,164 @@
+.container {
+  margin: 0 auto;
+  max-width: 1184px;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+}
+
+.logo {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.tagline {
+  margin: 0;
+  font-weight: 400;
+  color: #b4bac8;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.hero {
+  padding-top: 64px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: 12px;
+  color: #a59aff;
+}
+
+.title {
+  max-width: 704px;
+  margin: 20px 0 0;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.subtitle {
+  font-weight: 400;
+  max-width: 548px;
+  margin: 24px 0 0;
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.scanCard {
+  margin-top: 24px;
+}
+
+.previewCard {
+  margin-top: 24px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.codeBlock {
+  margin: 0;
+  padding: 12px 0;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-input);
+  font-family: var(--font-code);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.line {
+  display: flex;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.lineNumber {
+  width: 24px;
+  text-align: right;
+  color: var(--color-text-muted);
+}
+
+.highlighted {
+  background-color: rgba(255, 177, 120, 0.12);
+}
+
+.meta {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.severity {
+  font-weight: 500;
+  color: var(--color-severity-high);
+}
+
+.severity::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background-color: var(--color-severity-high);
+}
+
+.findingTitle {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.findingText {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
