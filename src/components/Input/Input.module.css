@@ -19,4 +19,15 @@
   color: var(--color-text);
   font-family: var(--font-main);
   font-size: 14px;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.input:hover {
+    border-color: #3A3E4A;
+}
+
+.input:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(119, 96, 232, 0.25);
+    outline: none;
 }
