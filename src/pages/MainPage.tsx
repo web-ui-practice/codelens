@@ -4,13 +4,7 @@ import { useNavigate } from 'react-router';
 import Card from '../components/Card/Card';
 import ScanForm from '../components/ScanForm/ScanForm';
 import { useTranslation } from 'react-i18next';
-
-const codeLines = [
-  { number: 40, code: '<article className="product">' },
-  { number: 41, code: '  <h2>{product.name}</h2>' },
-  { number: 42, code: '  <img src={product.image} />', highlighted: true },
-  { number: 43, code: '</article>' },
-];
+import { codeLines } from '../mocks';
 
 function MainPage() {
   const navigate = useNavigate();

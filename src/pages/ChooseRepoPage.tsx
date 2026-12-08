@@ -5,33 +5,7 @@ import styles from './ChooseRepoPage.module.css';
 import { useState } from 'react';
 import Card from '../components/Card/Card';
 import { useTranslation } from 'react-i18next';
-
-const repos = [
-  {
-    id: 'web-platform',
-    owner: 'acme',
-    name: 'web-platform',
-    stack: 'React, TypeScript',
-    updated: 'Updated 2 hours ago',
-    score: 82,
-  },
-  {
-    id: 'design-system',
-    owner: 'acme',
-    name: 'design-system',
-    stack: 'React, Storybook',
-    updated: 'Updated yesterday',
-    score: 94,
-  },
-  {
-    id: 'api-service',
-    owner: 'acme',
-    name: 'api-service',
-    stack: 'Node, TypeScript',
-    updated: 'Updated 3 days ago',
-    score: 71,
-  },
-];
+import { repos } from '../mocks';
 
 function ChooseRepoPage() {
   const { t } = useTranslation();
