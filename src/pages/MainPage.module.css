@@ -41,7 +41,7 @@
   margin: 0;
   font-weight: 400;
   color: #b4bac8;
-  font-size: 13px;
+  font-size: var(--font-size-13);
   line-height: 1.45;
   color: var(--color-text-muted);
 }
@@ -89,7 +89,7 @@
 
 .note {
   margin: 0;
-  font-size: 13px;
+  font-size: var(--font-size-13);
   color: var(--color-text-muted);
 }
 
@@ -125,7 +125,7 @@
   border-radius: 8px;
   background-color: var(--color-input);
   font-family: var(--font-code);
-  font-size: 13px;
+  font-size: var(--font-size-13);
   line-height: 1.7;
   color: var(--color-text);
 }
@@ -148,7 +148,7 @@
 
 .meta {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--font-size-14);
   line-height: 1.45;
   color: var(--color-text-muted);
 }
@@ -178,7 +178,7 @@
 
 .findingText {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: var(--font-size-14);
   line-height: 1.45;
   color: var(--color-text-muted);
 }

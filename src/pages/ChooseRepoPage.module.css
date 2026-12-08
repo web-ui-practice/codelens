@@ -14,7 +14,7 @@
 
 .subtitle {
   margin: 24px 0 0;
-  font-size: 14px;
+  font-size: var(--font-size-14);
   line-height: 1.45;
   color: var(--color-text-muted);
 }
@@ -54,7 +54,7 @@
 
 .repoName {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--font-size-14);
   font-weight: 600;
   line-height: 1.45;
   color: var(--color-text);
@@ -62,7 +62,7 @@
 
 .repoMeta {
   margin: 0;
-  font-size: 13px;
+  font-size: var(--font-size-13);
   line-height: 1.45;
   color: var(--color-text-muted);
 }
@@ -87,7 +87,7 @@
   display: flex;
   justify-content: space-between;
   margin-top: 24px;
-  font-size: 13px;
+  font-size: var(--font-size-13);
   color: var(--color-text-muted);
 }
 
@@ -111,7 +111,7 @@
 .emptyText {
   max-width: 400px;
   margin: 12px auto;
-  font-size: 14px;
+  font-size: var(--font-size-14);
   line-height: 1.45;
   color: var(--color-text-muted);
 }
