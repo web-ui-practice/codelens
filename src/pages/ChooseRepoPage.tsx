@@ -4,6 +4,7 @@ import ScanForm from '../components/ScanForm/ScanForm';
 import styles from './ChooseRepoPage.module.css';
 import { useState } from 'react';
 import Card from '../components/Card/Card';
+import { useTranslation } from 'react-i18next';
 
 const repos = [
   {
@@ -33,6 +34,7 @@ const repos = [
 ];
 
 function ChooseRepoPage() {
+  const { t } = useTranslation();
   const [selectedRepoId, setSelectedRepoId] = useState('web-platform');
   const [search, setSearch] = useState('');
   const filteredRepos = repos.filter((repo) =>
@@ -41,14 +43,14 @@ function ChooseRepoPage() {
 
   return (
     <main className={styles.container}>
-      <h1 className={styles.title}>Start with a repository.</h1>
+      <h1 className={styles.title}>{t('chooseRepo.title')}</h1>
       <p className={styles.subtitle}>
-        Connected as your GitHub account. Read-only access to selected repositories.
+        {t('chooseRepo.subtitle')}
       </p>
       <div className={styles.search}>
         <Input
-          label="Search repositories"
-          placeholder="Search your repositories"
+          label={t('chooseRepo.searchLabel')}
+          placeholder={t('chooseRepo.searchPlaceholder')}
           id="repo-search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
@@ -59,9 +61,9 @@ function ChooseRepoPage() {
         <div className={styles.empty}>
          <Card>
             <div className={styles.emptyInner}>
-             <h2 className={styles.emptyTitle}>No repositories connected yet</h2>
-             <p className={styles.emptyText}>Choose which GitHub repositories CodeLens can read. You can change this any time.</p>
-             <Button variant='primary'>Select repositories on GitHub</Button>
+             <h2 className={styles.emptyTitle}>{t('chooseRepo.emptyTitle')}</h2>
+             <p className={styles.emptyText}>{t('chooseRepo.emptyText')}</p>
+             <Button variant='primary'>{t('chooseRepo.emptyButton')}</Button>
             </div>
          </Card>
         </div>
@@ -85,7 +87,7 @@ function ChooseRepoPage() {
                     onClick={() => setSelectedRepoId(repo.id)}
                     variant={isSelected ? 'primary' : 'secondary'}
                   >
-                    Select repository
+                    {t('chooseRepo.selectButton')}
                   </Button>
                 </div>
               </li>
@@ -96,12 +98,12 @@ function ChooseRepoPage() {
 
       <div className={styles.scan}>
         <ScanForm
-          title="Or scan a public repository"
+          title={t('chooseRepo.scanTitle')}
           placeholder="https://github.com/owner/repository"
         />
       </div>
       <div className={styles.footer}>
-        <span>web-platform · 240 files · estimated cost</span>
+        <span>{t('chooseRepo.footerSummary')}</span>
         <span>~$0.08</span>
       </div>
     </main>

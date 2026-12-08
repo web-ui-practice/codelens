@@ -3,6 +3,7 @@ import Button from '../components/Button/Button';
 import { useNavigate } from 'react-router';
 import Card from '../components/Card/Card';
 import ScanForm from '../components/ScanForm/ScanForm';
+import { useTranslation } from 'react-i18next';
 
 const codeLines = [
   { number: 40, code: '<article className="product">' },
@@ -13,40 +14,40 @@ const codeLines = [
 
 function MainPage() {
   const navigate = useNavigate();
+  const { t } = useTranslation();
   return (
     <main className={styles.container}>
       <header className={styles.header}>
         <span className={styles.logo}>&lt;/&gt; CodeLens</span>
-        <p className={styles.tagline}>Built for thoughtful teams</p>
+        <p className={styles.tagline}>{t('mainPage.tagline')}</p>
       </header>
 
       <section className={styles.hero}>
-        <span className={styles.badge}>Your code, with a clearer view</span>
-        <h1 className={styles.title}>Ship with confidence. Not blind spots.</h1>
+        <span className={styles.badge}>{t('mainPage.badge')}</span>
+        <h1 className={styles.title}>{t('mainPage.title')}</h1>
         <p className={styles.subtitle}>
-          Find accessibility issues, code smells, and better ways forward. One repository, one
-          thoughtful AI scan.
+          {t('mainPage.subtitle')}
         </p>
 
         <div className={styles.cta}>
           <Button variant="primary" onClick={() => navigate('/connect-ai')}>
-            Continue with GitHub →
+            {t('mainPage.signInButton')}
           </Button>
-          <p className={styles.note}>Read-only access. Your code stays yours.</p>
+          <p className={styles.note}>{t('mainPage.accessNote')}</p>
         </div>
       </section>
 
       <div className={styles.scanCard}>
         <ScanForm
-          title="Just looking? Scan a public repo."
+          title={t('mainPage.scanTitle')}
           placeholder="https://github.com/acme/web-platform"
-          hint="Connect your AI provider before your first scan. No code is stored after analysis."
+          hint={t('mainPage.scanHint')}
         />
       </div>
 
       <div className={styles.previewCard}>
         <Card>
-          <p className={styles.eyebrow}>From blind spot to next step</p>
+          <p className={styles.eyebrow}>{t('mainPage.previewEyebrow')}</p>
           <div className={styles.previewGrid}>
             <pre className={styles.codeBlock}>
               {codeLines.map((line) => (
@@ -61,11 +62,11 @@ function MainPage() {
             </pre>
             <div className={styles.finding}>
               <p className={styles.meta}>
-                <span className={styles.severity}>High</span>· Accessibility · High confidence
+                <span className={styles.severity}>{t('mainPage.severity')}</span>{t('mainPage.findingMeta')}
               </p>
-              <h3 className={styles.findingTitle}>An image deserves a description.</h3>
+              <h3 className={styles.findingTitle}>{t('mainPage.findingTitle')}</h3>
               <p className={styles.findingText}>
-                Add descriptive alternative text so screen readers can tell the whole story.
+                {t('mainPage.findingText')}
               </p>
             </div>
           </div>

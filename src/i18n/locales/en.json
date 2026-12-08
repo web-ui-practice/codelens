@@ -1,6 +1,50 @@
 {
-    "scanForm": {
-     "urlLabel": "GitHub repository URL",
-     "submitButton": "Scan repository →"
-    }
+  "scanForm": {
+    "urlLabel": "GitHub repository URL",
+    "submitButton": "Scan repository →"
+  },
+  "mainPage": {
+    "tagline": "Built for thoughtful teams",
+    "badge": "Your code, with a clearer view",
+    "title": "Ship with confidence. Not blind spots.",
+    "subtitle": "Find accessibility issues, code smells, and better ways forward. One repository, one thoughtful AI scan.",
+    "signInButton": "Continue with GitHub →",
+    "accessNote": "Read-only access. Your code stays yours.",
+    "scanTitle": "Just looking? Scan a public repo.",
+    "scanHint": "Connect your AI provider before your first scan. No code is stored after analysis.",
+    "previewEyebrow": "From blind spot to next step",
+    "severity": "High",
+    "findingMeta": "· Accessibility · High confidence",
+    "findingTitle": "An image deserves a description.",
+    "findingText": "Add descriptive alternative text so screen readers can tell the whole story."
+  },
+  "connectAI": {
+    "titleLine1": "A second pair of eyes.",
+    "titleLine2": "Your choice of AI.",
+    "subtitle": "Connect a provider to scan your repositories and get clear, actionable insights.",
+    "stepProvider": "Connect a provider",
+    "stepRepository": "Choose a repository",
+    "stepResults": "Get a clear picture",
+    "cardTitle": "Connect your AI",
+    "cardText": "Sign in with OpenRouter. You stay in control of models and spend limits.",
+    "openRouterButton": "Connect with OpenRouter",
+    "advancedSummary": "Advanced: use your own API key",
+    "providerLabel": "Provider",
+    "apiKeyLabel": "API key",
+    "keyHint": "Stored encrypted and never shown again. Revoke it any time in Settings.",
+    "saveButton": "Save and continue",
+    "costLabel": "Estimated cost per scan"
+  },
+  "chooseRepo": {
+    "title": "Start with a repository.",
+    "subtitle": "Connected as your GitHub account. Read-only access to selected repositories.",
+    "searchLabel": "Search repositories",
+    "searchPlaceholder": "Search your repositories",
+    "emptyTitle": "No repositories connected yet",
+    "emptyText": "Choose which GitHub repositories CodeLens can read. You can change this any time.",
+    "emptyButton": "Select repositories on GitHub",
+    "selectButton": "Select repository",
+    "scanTitle": "Or scan a public repository",
+    "footerSummary": "web-platform · 240 files · estimated cost"
+  }
 }
