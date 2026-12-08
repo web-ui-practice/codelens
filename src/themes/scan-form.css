@@ -1,0 +1,6 @@
+:root {
+  --scan-form-title-size: 16px;
+  --scan-form-title-color: var(--color-text);
+  --scan-form-hint-size: var(--font-size-13);
+  --scan-form-hint-color: var(--color-text-muted);
+}

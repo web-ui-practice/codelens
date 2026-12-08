@@ -44,7 +44,7 @@
 }
 
 .repoCard:hover {
-  border-color: #3a3e4a;
+  border-color: var(--choose-repo-card-hover-border);
 }
 
 .selected,
@@ -76,7 +76,7 @@
 .score {
   font-size: 20px;
   font-weight: 600;
-  color: #a59aff;
+  color: var(--choose-repo-score-text);
 }
 
 .scan {

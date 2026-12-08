@@ -40,7 +40,6 @@
 .tagline {
   margin: 0;
   font-weight: 400;
-  color: #b4bac8;
   font-size: var(--font-size-13);
   line-height: 1.45;
   color: var(--color-text-muted);
@@ -59,7 +58,7 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   font-size: 12px;
-  color: #a59aff;
+  color: var(--main-page-badge-text);
 }
 
 .title {
@@ -143,7 +142,7 @@
 }
 
 .highlighted {
-  background-color: rgba(255, 177, 120, 0.12);
+  background-color: var(--main-page-severity-bg);
 }
 
 .meta {

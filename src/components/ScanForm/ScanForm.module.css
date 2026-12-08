@@ -1,9 +1,9 @@
 .title {
   margin: 0;
-  font-size: 16px;
+  font-size: var(--scan-form-title-size);
   font-weight: 600;
   line-height: 1.45;
-  color: var(--color-text);
+  color: var(--scan-form-title-color);
 }
 
 .form {
@@ -18,7 +18,7 @@
 
 .hint {
   margin: 12px 0 0;
-  font-size: var(--font-size-13);
+  font-size: var(--scan-form-hint-size);
   line-height: 1.45;
-  color: var(--color-text-muted);
+  color: var(--scan-form-hint-color);
 }
