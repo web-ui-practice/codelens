@@ -1,13 +1,18 @@
-import { Routes, Route } from 'react-router';
+import { Routes, Route, useLocation } from 'react-router';
 import ChooseRepoPage from './pages/ChooseRepoPage';
 import ConnectAIPage from './pages/ConnectAIPage';
 import MainPage from './pages/MainPage';
-import ScrollToTop from './components/ScrollToTop/ScrollToTop';
+import { useEffect } from 'react';
 
 function App() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
   return (
     <>
-      <ScrollToTop />
       <Routes>
         <Route path="/" element={<MainPage />} />
         <Route path="/connect-ai" element={<ConnectAIPage />} />
