@@ -17,9 +17,7 @@ function ConnectAIPage() {
             <br />
             {t('connectAI.titleLine2')}
           </h1>
-          <p className={styles.subtitle}>
-            {t('connectAI.subtitle')}
-          </p>
+          <p className={styles.subtitle}>{t('connectAI.subtitle')}</p>
           <ol className={styles.steps}>
             <li>{t('connectAI.stepProvider')}</li>
             <li>{t('connectAI.stepRepository')}</li>
@@ -29,9 +27,7 @@ function ConnectAIPage() {
 
         <Card>
           <h2 className={styles.cardTitle}>{t('connectAI.cardTitle')}</h2>
-          <p className={styles.cardText}>
-            {t('connectAI.cardText')}
-          </p>
+          <p className={styles.cardText}>{t('connectAI.cardText')}</p>
           <Button variant="primary" fullWidth>
             {t('connectAI.openRouterButton')}
           </Button>
@@ -40,10 +36,13 @@ function ConnectAIPage() {
             <summary className={styles.summary}>{t('connectAI.advancedSummary')}</summary>
             <form className={styles.form}>
               <Input label={t('connectAI.providerLabel')} id="provider" placeholder="OpenRouter" />
-              <Input label={t('connectAI.apiKeyLabel')} id="api-key" type="password" placeholder="sk-..." />
-              <p className={styles.hint}>
-                {t('connectAI.keyHint')}
-              </p>
+              <Input
+                label={t('connectAI.apiKeyLabel')}
+                id="api-key"
+                type="password"
+                placeholder="sk-..."
+              />
+              <p className={styles.hint}>{t('connectAI.keyHint')}</p>
               <Button variant="secondary" fullWidth>
                 {t('connectAI.saveButton')}
               </Button>

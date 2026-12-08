@@ -20,8 +20,18 @@ function MainPage() {
       <header className={styles.header}>
         <span className={styles.logo}>&lt;/&gt; CodeLens</span>
         <div className={styles.langSwitch}>
-         <Button variant={i18n.language === 'uk' ? 'primary' : 'secondary'} onClick={() => i18n.changeLanguage('uk')}>UA</Button>
-         <Button variant={i18n.language === 'en' ? 'primary' : 'secondary'} onClick={() => i18n.changeLanguage('en')}>EN</Button>
+          <Button
+            variant={i18n.language === 'uk' ? 'primary' : 'secondary'}
+            onClick={() => i18n.changeLanguage('uk')}
+          >
+            UA
+          </Button>
+          <Button
+            variant={i18n.language === 'en' ? 'primary' : 'secondary'}
+            onClick={() => i18n.changeLanguage('en')}
+          >
+            EN
+          </Button>
         </div>
         <p className={styles.tagline}>{t('mainPage.tagline')}</p>
       </header>
@@ -29,9 +39,7 @@ function MainPage() {
       <section className={styles.hero}>
         <span className={styles.badge}>{t('mainPage.badge')}</span>
         <h1 className={styles.title}>{t('mainPage.title')}</h1>
-        <p className={styles.subtitle}>
-          {t('mainPage.subtitle')}
-        </p>
+        <p className={styles.subtitle}>{t('mainPage.subtitle')}</p>
 
         <div className={styles.cta}>
           <Button variant="primary" onClick={() => navigate('/connect-ai')}>
@@ -66,12 +74,11 @@ function MainPage() {
             </pre>
             <div className={styles.finding}>
               <p className={styles.meta}>
-                <span className={styles.severity}>{t('mainPage.severity')}</span>{t('mainPage.findingMeta')}
+                <span className={styles.severity}>{t('mainPage.severity')}</span>
+                {t('mainPage.findingMeta')}
               </p>
               <h3 className={styles.findingTitle}>{t('mainPage.findingTitle')}</h3>
-              <p className={styles.findingText}>
-                {t('mainPage.findingText')}
-              </p>
+              <p className={styles.findingText}>{t('mainPage.findingText')}</p>
             </div>
           </div>
         </Card>

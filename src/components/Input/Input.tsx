@@ -15,7 +15,14 @@ function Input({ label, id, placeholder, type = 'text', value, onChange }: Input
       <label htmlFor={id} className={styles.label}>
         {label}
       </label>
-      <input id={id} type={type} className={styles.input} placeholder={placeholder} value={value} onChange={onChange} />
+      <input
+        id={id}
+        type={type}
+        className={styles.input}
+        placeholder={placeholder}
+        value={value}
+        onChange={onChange}
+      />
     </div>
   );
 }

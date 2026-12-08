@@ -44,9 +44,7 @@ function ChooseRepoPage() {
   return (
     <main className={styles.container}>
       <h1 className={styles.title}>{t('chooseRepo.title')}</h1>
-      <p className={styles.subtitle}>
-        {t('chooseRepo.subtitle')}
-      </p>
+      <p className={styles.subtitle}>{t('chooseRepo.subtitle')}</p>
       <div className={styles.search}>
         <Input
           label={t('chooseRepo.searchLabel')}
@@ -59,13 +57,13 @@ function ChooseRepoPage() {
 
       {filteredRepos.length === 0 ? (
         <div className={styles.empty}>
-         <Card>
+          <Card>
             <div className={styles.emptyInner}>
-             <h2 className={styles.emptyTitle}>{t('chooseRepo.emptyTitle')}</h2>
-             <p className={styles.emptyText}>{t('chooseRepo.emptyText')}</p>
-             <Button variant='primary'>{t('chooseRepo.emptyButton')}</Button>
+              <h2 className={styles.emptyTitle}>{t('chooseRepo.emptyTitle')}</h2>
+              <p className={styles.emptyText}>{t('chooseRepo.emptyText')}</p>
+              <Button variant="primary">{t('chooseRepo.emptyButton')}</Button>
             </div>
-         </Card>
+          </Card>
         </div>
       ) : (
         <ul className={styles.repoList}>
@@ -77,8 +75,12 @@ function ChooseRepoPage() {
                 className={`${styles.repoCard} ${isSelected ? styles.selected : ''}`}
               >
                 <div>
-                  <p className={styles.repoName}>{repo.owner} / {repo.name}</p>
-                  <p className={styles.repoMeta}>{repo.stack} · {repo.updated}</p>
+                  <p className={styles.repoName}>
+                    {repo.owner} / {repo.name}
+                  </p>
+                  <p className={styles.repoMeta}>
+                    {repo.stack} · {repo.updated}
+                  </p>
                 </div>
 
                 <div className={styles.repoActions}>

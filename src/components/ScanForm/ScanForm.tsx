@@ -18,7 +18,7 @@ function ScanForm({ title, placeholder, hint }: ScanFormProps) {
       <h2 className={styles.title}>{title}</h2>
       <form className={styles.form}>
         <div className={styles.row}>
-          <Input label= {t('scanForm.urlLabel')} id="repo-url" placeholder={placeholder} />
+          <Input label={t('scanForm.urlLabel')} id="repo-url" placeholder={placeholder} />
           <Button variant="secondary">{t('scanForm.submitButton')}</Button>
         </div>
       </form>

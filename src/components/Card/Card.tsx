@@ -1,15 +1,11 @@
-import styles from './Card.module.css'
+import styles from './Card.module.css';
 
 type CardProps = {
- children: React.ReactNode
-}
+  children: React.ReactNode;
+};
 
-function Card ({children}: CardProps) {
- return (
-    
-     <div className={styles.card}>{children}</div>
-    
- )
+function Card({ children }: CardProps) {
+  return <div className={styles.card}>{children}</div>;
 }
 
 export default Card;
