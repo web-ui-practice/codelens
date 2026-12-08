@@ -1,0 +1,6 @@
+{
+    "scanForm": {
+     "urlLabel": "GitHub repository URL",
+     "submitButton": "Scan repository →"
+    }
+}
