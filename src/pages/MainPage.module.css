@@ -17,6 +17,26 @@
   color: var(--color-text);
 }
 
+.langSwitch {
+  display: flex;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.langSwitch button {
+  border: none;
+  border-radius: 0;
+  padding: 8px 12px;
+}
+
+.langSwitch button:first-child {
+  border-radius: 7px 0 0 7px;
+}
+
+.langSwitch button:last-child {
+  border-radius: 0 7px 7px 0;
+}
+
 .tagline {
   margin: 0;
   font-weight: 400;

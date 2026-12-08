@@ -14,11 +14,15 @@ const codeLines = [
 
 function MainPage() {
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
     <main className={styles.container}>
       <header className={styles.header}>
         <span className={styles.logo}>&lt;/&gt; CodeLens</span>
+        <div className={styles.langSwitch}>
+         <Button variant={i18n.language === 'uk' ? 'primary' : 'secondary'} onClick={() => i18n.changeLanguage('uk')}>UA</Button>
+         <Button variant={i18n.language === 'en' ? 'primary' : 'secondary'} onClick={() => i18n.changeLanguage('en')}>EN</Button>
+        </div>
         <p className={styles.tagline}>{t('mainPage.tagline')}</p>
       </header>
 
