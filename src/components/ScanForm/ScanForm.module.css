@@ -1,0 +1,24 @@
+.title {
+  margin: 0;
+  font-size: var(--scan-form-title-size);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--scan-form-title-color);
+}
+
+.form {
+  margin-top: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: var(--scan-form-hint-size);
+  line-height: 1.45;
+  color: var(--scan-form-hint-color);
+}

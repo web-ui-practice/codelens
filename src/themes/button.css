@@ -1,0 +1,15 @@
+:root {
+  --button-radius: 8px;
+  --button-padding: 12px 17px;
+  --button-font-size: var(--font-size-14);
+  --button-font-weight: 500;
+  --button-focus-color: var(--color-accent);
+  --button-primary-bg: var(--color-accent);
+  --button-primary-text: #fff;
+  --button-primary-hover-bg: #8a75ee;
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-border: var(--color-border);
+  --button-secondary-text: #f3f4f7;
+  --button-secondary-hover-bg: #22262f;
+  --button-secondary-hover-border: #3a3e4a;
+}

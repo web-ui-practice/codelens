@@ -1,0 +1,6 @@
+:root {
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --card-radius: 12px;
+  --card-padding: 24px;
+}

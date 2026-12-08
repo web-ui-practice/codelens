@@ -1,0 +1,46 @@
+.button {
+  border-radius: var(--button-radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: var(--button-font-weight);
+  font-size: var(--button-font-size);
+  padding: var(--button-padding);
+  font-family: var(--font-main);
+  transition:
+    background-color var(--transition),
+    transform var(--transition),
+    border-color var(--transition);
+}
+
+.button:active {
+  transform: scale(0.9);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--button-focus-color);
+  outline-offset: 2px;
+}
+
+.primary {
+  background-color: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+
+.primary:hover {
+  background-color: var(--button-primary-hover-bg);
+}
+
+.secondary {
+  background-color: var(--button-secondary-bg);
+  border: 1px solid var(--button-secondary-border);
+  color: var(--button-secondary-text);
+}
+
+.secondary:hover {
+  background-color: var(--button-secondary-hover-bg);
+  border-color: var(--button-secondary-hover-border);
+}
+
+.fullWidth {
+  width: 100%;
+}
