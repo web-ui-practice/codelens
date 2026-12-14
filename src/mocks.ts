@@ -31,3 +31,5 @@ export const codeLines = [
   { number: 42, code: '  <img src={product.image} />', highlighted: true },
   { number: 43, code: '</article>' },
 ];
+
+export const findingsCount = 24;
