@@ -23,10 +23,10 @@
   color: var(--color-text);
 }
 
-/* ===== Пошук з іконкою ===== */
+/* ===== Search with icon ===== */
 .search {
-  position: relative; /* точка відліку для іконки */
-  --input-padding: 0 12px 0 36px; /* перевизначаємо змінну Input: зліва місце під лупу */
+  position: relative; /* positioning context for the icon */
+  --input-padding: 0 12px 0 36px; /* override Input padding: room for the icon on the left */
 }
 
 .searchIcon {
@@ -35,7 +35,7 @@
   left: 12px;
   transform: translateY(-50%);
   color: var(--color-text-muted);
-  pointer-events: none; /* клік по лупі проходить в input */
+  pointer-events: none; /* clicks on the icon go through to the input */
 }
 
 .list {
@@ -86,7 +86,7 @@
   color: #a59aff;
 }
 
-/* нейтральне число (Findings) — колір як у тексту */
+/* neutral count (Findings) uses the text color */
 .countNeutral {
   color: var(--color-text);
 }
