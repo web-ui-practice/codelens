@@ -46,5 +46,17 @@
     "selectButton": "Обрати репозиторій",
     "scanTitle": "Або проскануйте публічний репозиторій",
     "footerSummary": "web-platform · 240 файлів · орієнтовна вартість"
+  },
+  "sidebar": {
+    "sideInput": "Знайти репозиторій",
+    "overview": "Огляд",
+    "findings": "Знахідки",
+    "askYourRepo": "Запитати репозиторій",
+    "sideHistory": "Історія сканувань",
+    "repositories": "Репозиторії",
+    "workspaceTitle": "Особистий простір",
+    "workspaceText": "Підключено 3 репозиторії",
+    "settings": "Налаштування",
+    "addRepository": "Додати репозиторій"
   }
 }
