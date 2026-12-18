@@ -3,6 +3,7 @@ import styles from './ScanPage.module.css';
 import Button from '../components/Button/Button';
 import ScanProgress from "../components/ScanProgress/ScanProgress";
 import StatCard from "../components/StatCard/StatCard";
+import FindingCard from "../components/FindingCard/FindingCard";
 
 function ScanPage () {
     return (
@@ -29,6 +30,33 @@ function ScanPage () {
             <StatCard value="00:42" label="Elapsed"/>
             <StatCard value="~$0.08" label="Estimated cost"/>
          </div>
+         <section className={styles.findingsSection}>
+            <h2 className={styles.sectionTitle}>Findings as they arrive</h2>
+            <ul className={styles.findings}>
+               <li>
+                  <FindingCard
+                     title="Image is missing alternative text"
+                     location="src/components/ProductCard.tsx:42"
+                     severity="high"
+                  />
+               </li>
+               <li>
+                  <FindingCard
+                     title="Form input needs a visible label"
+                     location="src/checkout/AddressForm.tsx:24"
+                     severity="medium"
+                  />
+               </li>
+               <li>
+                  <FindingCard
+                     title="Prefer a named constant over a magic number"
+                     location="src/hooks/useCart.ts:52"
+                     severity="low"
+                  />
+               </li>
+            </ul>
+         </section>
+         <Button variant="secondary">Cancel scan</Button>
         </>
     )
 }
