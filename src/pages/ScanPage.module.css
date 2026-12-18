@@ -36,3 +36,29 @@
 .crumbCurrent {
   color: var(--color-text-muted);
 }
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 24px 0 4px;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: var(--font-size-13);
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}

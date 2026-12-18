@@ -1,10 +1,12 @@
 import { Link } from "react-router";
 import styles from './ScanPage.module.css';
+import Button from '../components/Button/Button';
 
 function ScanPage () {
     return (
         <>
          <header className={styles.header}>
+          <div className={styles.topRow}>
             <nav aria-label="Breadcrumb">
                 <ol className={styles.breadcrumbs}>
                     <li className={styles.crumb}><Link className={styles.crumbLink} to='/workspace'>Workspace</Link></li>
@@ -13,6 +15,10 @@ function ScanPage () {
                     <li className={`${styles.crumb} ${styles.crumbCurrent}`} aria-current="page">Scan</li>
                 </ol>
             </nav>
+            <Button variant="secondary">Scan public repo</Button>
+          </div>
+          <h1 className={styles.title}>Scanning web-platform</h1>
+          <p className={styles.subtitle}>main · started 42 seconds ago</p>
          </header>
         </>
     )
