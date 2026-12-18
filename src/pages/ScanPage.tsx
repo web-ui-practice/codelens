@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import styles from './ScanPage.module.css';
 import Button from '../components/Button/Button';
+import ScanProgress from "../components/ScanProgress/ScanProgress";
 
 function ScanPage () {
     return (
@@ -20,6 +21,8 @@ function ScanPage () {
           <h1 className={styles.title}>Scanning web-platform</h1>
           <p className={styles.subtitle}>main · started 42 seconds ago</p>
          </header>
+         <ScanProgress />
+         
         </>
     )
 }

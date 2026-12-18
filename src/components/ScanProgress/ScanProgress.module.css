@@ -1,0 +1,90 @@
+/* ===== Header row: title + counter ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--font-size-14);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.counter {
+  font-size: var(--font-size-13);
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.track {
+  height: 8px;
+  border-radius: 4px;
+  background-color: var(--color-surface-raised);
+  overflow: hidden; 
+}
+
+.fill {
+  height: 100%; 
+  border-radius: 4px;
+  background-color: var(--color-accent);
+  transition: width 300ms ease;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.stepLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--font-size-14);
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+/* status dot, color comes from the status class below */
+.stepLabel::before {
+  content: '';
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--dot-color);
+}
+
+.stepStatus {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+/* ===== Status modifiers: only set the dot color ===== */
+.done {
+  --dot-color: #a59aff;
+}
+
+.inProgress {
+  --dot-color: #e4c76b;
+}
+
+.waiting {
+  --dot-color: var(--color-text-muted);
+}
