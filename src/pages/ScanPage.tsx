@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import styles from './ScanPage.module.css';
 import Button from '../components/Button/Button';
 import ScanProgress from "../components/ScanProgress/ScanProgress";
+import StatCard from "../components/StatCard/StatCard";
 
 function ScanPage () {
     return (
@@ -22,7 +23,12 @@ function ScanPage () {
           <p className={styles.subtitle}>main · started 42 seconds ago</p>
          </header>
          <ScanProgress />
-         
+         <div className={styles.stats}>
+            <StatCard value="164 / 240" label="Files analyzed"/>
+            <StatCard value="11" label="Findings so far"/>
+            <StatCard value="00:42" label="Elapsed"/>
+            <StatCard value="~$0.08" label="Estimated cost"/>
+         </div>
         </>
     )
 }
