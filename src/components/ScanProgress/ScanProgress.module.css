@@ -76,7 +76,6 @@
   color: var(--color-text-muted);
 }
 
-/* ===== Status modifiers: only set the dot color ===== */
 .done {
   --dot-color: #a59aff;
 }

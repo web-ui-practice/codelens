@@ -90,5 +90,5 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  --card-padding: 16px 20px; /* finding cards are more compact than the default Card */
+  --card-padding: 16px 20px;
 }

@@ -4,6 +4,7 @@ import Button from '../components/Button/Button';
 import ScanProgress from "../components/ScanProgress/ScanProgress";
 import StatCard from "../components/StatCard/StatCard";
 import FindingCard from "../components/FindingCard/FindingCard";
+import { scanPercent, scanSteps } from "../mocks";
 
 function ScanPage () {
     return (
@@ -23,7 +24,7 @@ function ScanPage () {
           <h1 className={styles.title}>Scanning web-platform</h1>
           <p className={styles.subtitle}>main · started 42 seconds ago</p>
          </header>
-         <ScanProgress />
+         <ScanProgress steps={scanSteps} percent={scanPercent}/>
          <div className={styles.stats}>
             <StatCard value="164 / 240" label="Files analyzed"/>
             <StatCard value="11" label="Findings so far"/>

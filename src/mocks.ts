@@ -1,3 +1,5 @@
+import type { ScanStepProps } from "./components/ScanProgress/ScanProgress";
+
 export const repos = [
   {
     id: 'web-platform',
@@ -33,3 +35,14 @@ export const codeLines = [
 ];
 
 export const findingsCount = 24;
+
+export const scanSteps:ScanStepProps[] = [
+  { id: 'clone', label: 'Cloning repository', status: 'done' },
+  { id: 'index', label: 'Indexing files', status: 'done' },
+  { id: 'analyz', label: 'Analyzing accessibility', status: 'inProgress' },
+  { id: 'practice', label: 'Best practices', status: 'waiting' },
+  { id: 'code', label: 'Code smells', status: 'waiting' },
+  { id: 'summar', label: 'Summarizing', status: 'waiting' },
+];
+
+export const scanPercent = 45;
