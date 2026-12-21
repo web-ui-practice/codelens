@@ -44,7 +44,7 @@
     "emptyText": "Choose which GitHub repositories CodeLens can read. You can change this any time.",
     "emptyButton": "Select repositories on GitHub",
     "selectButton": "Select repository",
-    "scanTitle": "Or scan мa public repository",
+    "scanTitle": "Or scan a public repository",
     "footerSummary": "web-platform · 240 files · estimated cost"
   },
   "sidebar": {
